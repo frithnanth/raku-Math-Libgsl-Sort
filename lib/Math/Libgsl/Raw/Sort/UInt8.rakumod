@@ -5,9 +5,10 @@ unit module Math::Libgsl::Raw::Sort::UInt8:ver<0.0.3>:auth<zef:FRITH>;
 use NativeCall;
 use Math::Libgsl::Raw::Matrix :ALL;
 use Math::Libgsl::Raw::Permutation :ALL;
+use Math::Libgsl::Constants;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out).out.slurp(:close).split("\n").grep(/^ \s+ libgsl\.so\. \d+ /).sort.head.comb(/\S+/).head;
+  $DYLIB-LOC
 }
 
 # Sort::Uint8ing vectors

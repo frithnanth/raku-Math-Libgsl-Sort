@@ -6,9 +6,9 @@
   "build-depends": [
   ],
   "depends": [
-    "Math::Libgsl::Constants",
-    "Math::Libgsl::Matrix",
-    "Math::Libgsl::Permutation"
+    "Math::Libgsl::Constants:ver<0.0.14+>",
+    "Math::Libgsl::Matrix:ver<0.6.4+>",
+    "Math::Libgsl::Permutation:ver<0.1.2+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Sort.",
   "license": "Artistic-2.0",
