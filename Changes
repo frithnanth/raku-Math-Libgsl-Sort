@@ -1,6 +1,8 @@
 Revision history for Math-Libgsl-Sort
 
 {{$NEXT}}
+
+0.0.4  2026-12-22T18:42:34Z
     - Add support for MacOS
 
 0.0.3  2022-12-04T12:08:03+01:00
