@@ -38,7 +38,7 @@
   },
   "resources": [
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-Sort.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-Sort.git",
   "tags": [
     "math",
     "nativecall"
